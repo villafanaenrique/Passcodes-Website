@@ -65,6 +65,12 @@
     </dialog>
 
     <body>
+        <div id="platform-warning" style="display:none;background:#ff9800;color:#000;text-align:center;padding:10px;font-weight:bold">
+            ⚠️ Passcodes is for Android only. Please visit from your Android device.
+        </div>
+        <script>
+            if (!/Android/i.test(navigator.userAgent)) document.getElementById("platform-warning").style.display = "block";
+        </script>
         <header>
             <nav class="navbar">
                 <a href="index.html" class="nav-btn active-nav">Home</a>
